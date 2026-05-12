@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Cars - SAINT MOTORS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .car-card { transition: all 0.10s ease; }
+    .car-card:hover { transform: translateY(-12px); box-shadow: 0 20px 25px -5px rgba(95, 218, 245, 0.5); }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+ <!-- Navbar -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="logo.png" alt="Saint Motors" class="h-14 w-auto drop-shadow-lg">
+      <div>
+        <h1 class="text-2xl font-black tracking-tight">SAINT MOTORS</h1>
+        <p class="text-xs text-sky-400 -mt-1">Where Legends Come to Life</p>
+      </div>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="index.html" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" class="hover:text-sky-400">Services</a>
+      <a href="about.html" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" class="hover:text-sky-400">Contact</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-3xl" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-zinc-800 px-6 py-6">
+    <div class="flex flex-col gap-6 text-lg">
+      <a href="index.html" onclick="toggleMenu()" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" onclick="toggleMenu()" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" onclick="toggleMenu()" class="hover:text-sky-400">Services</a>
+      <a href="about.html" onclick="toggleMenu()" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" onclick="toggleMenu()" class="hover:text-sky-400">Contact</a>
+    </div>
+  </div>
+</nav>
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <h1 class="text-5xl font-bold text-center mb-4">Browse Our Cars</h1>
+    <p class="text-center text-zinc-400 mb-12">Top Brands • Best Prices in Rwanda & out side of the word</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+ <!-- apolo -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/1200x/43/66/2b/43662bbacd9fb6a44d28225efe69dbb2.jpg" alt="apolo" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">apolo</h3>
+          <p class="text-emerald-400 text-sm">benzine</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">900,000,000 RWF</p>
+          <button onclick="showDetail('apolo', '900,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div> 
+
+      
+      <!-- BUGATTI centocide -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/09/90/c7/0990c77613bb187b13d1839f38234d67.jpg" alt="BUGGATI CENTOCIDE" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">BUGGATI CENTOCIDE</h3>
+          <p class="text-emerald-400 text-sm">Sportage</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">1,500,500,000 RWF</p>
+          <button onclick="showDetail('BUGGATI CENTOCIDE', '1,500,500,000 RWF')"   class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      <!-- toyota supra mk4 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/84/04/39/84043987fb3d22e167aa5156a6730acb.jpg" alt="Toyota supra mk4" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Toyota  supra mk4</h3>
+          <p class="text-emerald-400 text-sm">sport</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">100,500,000 RWF</p>
+          <button onclick="showDetail('Toyota supra mk4', '100,500,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      <!-- Mercedes C-Class -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/d4/e5/4c/d4e54c6581805d5945d1cba6121a307c.jpg" alt="Mercedes C-Class" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Mercedes C-Class 2023</h3>
+          <p class="text-emerald-400 text-sm">Luxury Sedan</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">52,000,000 RWF</p>
+          <button onclick="showDetail('Mercedes C-Class 2023', '52,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      <!-- Bugatti Veyron -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/webp80/736x/ae/ae/bd/aeaebd758c62833c7ccf1ef08a60a58f.webp" alt="Bugatti Veyron" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Bugatti Veyron 2023</h3>
+          <p class="text-emerald-400 text-sm">Supercar</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">812,000,000 RWF</p>
+          <button onclick="showDetail('Bugatti Veyron 2023', '812,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+        <!-- Mazda Rx8 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/c4/66/da/c466da4b2a092acf97d9558b35adb130.jpg" alt="Mazda Rx8" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Mazda Rx8 2023</h3>
+          <p class="text-emerald-400 text-sm">Sports Car</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">122,000,000 RWF</p>
+          <button onclick="showDetail('Mazda Rx8 2023', '122,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/webp80/736x/ae/ae/bd/aeaebd758c62833c7ccf1ef08a60a58f.webp" alt="Bugatti Veyron" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Bugatti Veyron 2023</h3>
+          <p class="text-emerald-400 text-sm">Supercar</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">812,000,000 RWF</p>
+          <button onclick="showDetail('Bugatti Veyron 2023', '812,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+
+      <!-- Hyundai Tucson -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/dd/36/0b/dd360b6b03ce811234858098c6bc1fe5.jpg" alt="Hyundai Tucson" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Hyundai Tucson 2024</h3>
+          <p class="text-emerald-400 text-sm">SUV</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">92,000,000 RWF</p>
+          <button onclick="showDetail('Hyundai Tucson 2024', '92,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      <!-- Kia Sportage -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/webp80/1200x/35/89/bc/3589bcf7df9a276223a0d817ec2a3872.webp" alt="Kia Sportage" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Kia Sportage 2023</h3>
+          <p class="text-emerald-400 text-sm">SUV</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">121,500,000 RWF</p>
+          <button onclick="showDetail('Kia Sportage 2023', '121,500,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      
+      <!-- gtr r34 skyline -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/1200x/a2/9c/ff/a29cff0038ae16b2ca20b8c7374cb649.jpg" alt="gtr r34 skyline" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">gtr r34 skyline</h3>
+          <p class="text-emerald-400 text-sm">sport</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">121,500,000 RWF</p>
+          <button onclick="showDetail('gtr r34 skyline', '121,500,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+   <!-- BUGATTI chironi -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/d4/0a/0a/d40a0afbc8ddc04c3d6e44acf7b1f8ec.jpg" alt="bugatti chironi" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">bugatti chironi</h3>
+          <p class="text-emerald-400 text-sm">Sportage</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">919,500,000 RWF</p>
+          <button onclick="showDetail('bugatti chironi', '919,500,000 RWF')"   class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+
+      <!-- Honda CR-V -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/21/5b/fa/215bfa16ab671eb8ce6fe1a939a2e236.jpg" alt="Honda CR-V" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Honda CR-V 2023</h3>
+          <p class="text-emerald-400 text-sm">SUV</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">34,900,000 RWF</p>
+          <button onclick="showDetail('Honda CR-V 2023', '34,900,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">
+            View Details</button>
+        </div>
+      </div>
+
+      <!-- Ford Ranger -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/1200x/ce/70/dd/ce70dd8b74a06612c72f5eb82dd062f6.jpg" alt="Ford Ranger" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Ford Ranger 2023</h3>
+          <p class="text-emerald-400 text-sm">Pickup Truck</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">37,500,000 RWF</p>
+          <button onclick="showDetail('Ford Ranger 2023', '37,500,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+       <!-- Bugatti Divo -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/b8/4a/6b/b84a6bf56de1e5b2f13139b7b0f563fe.jpg" alt="Bugatti Divo" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Bugatti Divo</h3>
+          <p class="text-emerald-400 text-sm">Luxury Hypercar</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">405,000,000 RWF</p>
+          <button onclick="showDetail('Bugatti Divo', '405,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+
+      
+       <!-- Dodge Challenger Demon -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/1200x/83/6b/c6/836bc688362f539de39bd826cc5c2d0c.jpg" alt="Dodge Challenger Demon " class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">Dodge Challenger Demon </h3>
+          <p class="text-emerald-400 text-sm"> Hypercar</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">105,000,000 RWF</p>
+          <button onclick="showDetail('Dodge Challenger Demon ', '105,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+       <!-- buggati tourbillon -->
+
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden car-card">
+        <img src="https://i.pinimg.com/736x/75/fc/97/75fc972e355a55d1a545cf2a6518b928.jpg" alt="buggati tourbillon" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl">buggati tourbillon</h3>
+          <p class="text-emerald-400 text-sm">Luxury Hypercar</p>
+          <p class="text-2xl font-semibold text-emerald-400 mt-2">890,000,000 RWF</p>
+          <button onclick="showDetail('buggati tourbillon', '890,000,000 RWF')" class="mt-6 w-full bg-red-600 hover:bg-red-700 py-4 rounded-2xl font-semibold">View Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showDetail(name, price) {
+      alert(`🚗 ${name}\n\nPrice: ${price}\n\nInterested? Contact us now!\n\n📞 0788582330\n✉️ chrisjessmy48@gmail.com`);
+    }
+  </script>
+
+   <!--  Footer -->
+  <footer class="bg-zinc-950 py-16 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-10">
+
+      <!-- Logo -->
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-sky-500 rounded-2xl flex items-center justify-center">
+            <i class="fa-solid fa-car text-white text-3xl"></i>
+          </div>
+          <h2 class="text-2xl font-bold">SAINT MOTORS</h2>
+        </div>
+        <p class="text-zinc-400">Where Legends Come to Life</p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">What We Do</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li>Car Sales</li>
+          <li>Quality Inspection</li>
+          <li>Flexible Financing</li>
+          <li>After Sales Service</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Company</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="about.html" class="hover:text-white">About Us</a></li>
+          <li>Our Story</li>
+          <li>Careers</li>
+          <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="browse.html" class="hover:text-white">Browse Cars</a></li>
+          <zli>Services</li>
+          <li>Brands</li>
+          <li>FAQs</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h4 class="font-semibold mb-4">Connect With Us</h4>
+        <div class="flex gap-5 text-3xl mb-6">
+          <a href="https://wa.me/250788582330" target="_blank" class="hover:text-green-500"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/drey_o" target="_blank" class="hover:text-pink-500"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-sky-400"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p class="text-sm text-zinc-400">
+          Tel: <a href="tel:0788582330" class="hover:text-white">07885 82330</a><br>
+          Tel: <a href="tel:0782347955" class="hover:text-white">07823 47955</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center text-zinc-500 text-sm mt-16 pt-8 border-t border-zinc-800">
+      © 2026 SAINT MOTORS • Kigali & Musanze, Rwanda • All Rights Reserved
+    </div>
+  </footer>
+    <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>

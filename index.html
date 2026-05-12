@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAINT MOTORS | Where Legends Come to Life</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), 
+                        url('https://i.pinimg.com/736x/52/df/25/52df25343ac1e6878120d011b5cf309f.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .car-card { transition: all 0.3s ease; }
+    .car-card:hover { transform: translateY(-10px); }
+    .btn-primary {
+      background-color: #0ea5e9;
+      transition: all 0.3s;
+    }
+    .btn-primary:hover {
+      background-color: #0284c8;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <!-- Responsive Navbar -->
+  <!-- Navbar -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="logo.png" alt="Saint Motors" class="h-14 w-auto drop-shadow-lg">
+      <div>
+        <h1 class="text-2xl font-black tracking-tight">SAINT MOTORS</h1>
+        <p class="text-xs text-sky-400 -mt-1">Where Legends Come to Life</p>
+      </div>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="index.html" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" class="hover:text-sky-400">Services</a>
+      <a href="about.html" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" class="hover:text-sky-400">Contact</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-3xl" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-zinc-800 px-6 py-6">
+    <div class="flex flex-col gap-6 text-lg">
+      <a href="index.html" onclick="toggleMenu()" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" onclick="toggleMenu()" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" onclick="toggleMenu()" class="hover:text-sky-400">Services</a>
+      <a href="about.html" onclick="toggleMenu()" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" onclick="toggleMenu()" class="hover:text-sky-400">Contact</a>
+    </div>
+  </div>
+</nav>
+  
+  <!-- Hero Slider -->
+<section class="relative h-screen overflow-hidden">
+  
+  <!-- Slides -->
+  <div id="slider" class="relative h-full">
+    
+    <!-- Slide 1 -->
+    <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: 
+    url('https://i.pinimg.com/736x/52/df/25/52df25343ac1e6878120d011b5cf309f.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">WHERE LEGENDS<br>COME TO LIFE</h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10 max-w-lg">Discover Premium Cars in Rwanda</p>
+          <a href="browse.html" class="inline-block bg-sky-500 hover:bg-sky-600 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            Browse Collection
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000" style="background-image: 
+    url('https://i.pinimg.com/736x/4d/76/d8/4d76d8443bee51f26ef6563fb5c87f76.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">SPORT CARS</h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10">Feel the power and speed</p>
+          <a href="browse.html" class="inline-block bg-red-600 hover:bg-red-700 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            Explore Sports Cars
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000" style="background-image:
+     url('https://i.pinimg.com/736x/5a/67/f4/5a67f438bf67c1b41661f4101ffe67e7.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">BMW COMPETION </h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10">Drive like royalty</p>
+          <a href="browse.html" class="inline-block bg-amber-500 hover:bg-amber-600 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            View BMW cars
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 4 - Luxury -->
+    <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000" 
+         style="background-image: url('https://i.pinimg.com/736x/01/b3/41/01b3414ae703f3265c08fdebb355ad26.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">LUXURY CARS</h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10">Drive in Elegance</p>
+          <a href="browse.html" class="inline-block bg-amber-500 hover:bg-amber-600 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            View Luxury Collection
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5 - Off-Road -->
+    <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000" 
+         style="background-image: url('https://i.pinimg.com/1200x/db/c9/93/dbc9937633297010bf758574464c8715.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">OFF-ROAD POWER</h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10">Built for Adventure</p>
+          <a href="browse.html" class="inline-block bg-emerald-600 hover:bg-emerald-700 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            Explore Off-Road
+          </a>
+        </div>
+      </div>
+    </div>
+     <!-- Slide 6 - sport car -->
+    <div class="slide absolute inset-0 bg-cover bg-center opacity-0 transition-opacity duration-1000" 
+         style="background-image: url('https://i.pinimg.com/736x/75/3d/12/753d12e9c8c9d3651b2534578842298c.jpg')">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/60 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 text-center md:text-left">
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">SPORT CARS</h1>
+          <p class="text-xl md:text-2xl text-zinc-300 mb-10">Built for Excellence</p>
+          <a href="browse.html" class="inline-block bg-emerald-600 hover:bg-emerald-700 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+            Explore for Exellence
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Arrows -->
+  <button onclick="prevSlide()" class="absolute left-6 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-4 rounded-full z-10 transition">
+    <i class="fa-solid fa-chevron-left text-2xl"></i>
+  </button>
+  <button onclick="nextSlide()" class="absolute right-6 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-4 rounded-full z-10 transition">
+    <i class="fa-solid fa-chevron-right text-2xl"></i>
+  </button>
+
+  <!-- Dots -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex gap-3 z-10">
+    <button onclick="goToSlide(0)" class="dot w-3 h-3 rounded-full bg-white"></button>
+    <button onclick="goToSlide(1)" class="dot w-3 h-3 rounded-full bg-white/50"></button>
+    <button onclick="goToSlide(2)" class="dot w-3 h-3 rounded-full bg-white/50"></button>
+   <button onclick="goToSlide(3)" class="dot w-3 h-3 rounded-full bg-white/50"></button>
+    <button onclick="goToSlide(4)" class="dot w-3 h-3 rounded-full bg-white/50"></button>
+    <button onclick="goToSlide(5)" class="dot w-3 h-3 rounded-full bg-white/50"></button>
+  </div>
+
+</section>
+
+  <!-- Electric Cars -->
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">ELECTRIC CARS</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/2c/b7/04/2cb704a547c87a9314de0d9452722d87.jpg" class="w-full h-56 object-cover" alt="Dodge Charger">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Dodge Charger Hypercar</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+     <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/7c/38/9a/7c389af68c8b065a547dfa21ac8dccde.jpg"
+          class="w-full h-56 object-cover" alt="Dodge Charger">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Mercedes-Benz CLA Electric</h3>
+             <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+      
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/21/5b/fa/215bfa16ab671eb8ce6fe1a939a2e236.jpg" alt="aston martin" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">aston martin</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/7e/81/9e/7e819eb954435b4e7d502b339e9603d4.jpg" alt="Land Rover Sedan" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Land Rover Sedan</h3>
+             <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/db/6f/b9/db6fb9a5ba59cbc5f5ee0cea312d228a.jpg" alt="Lamborghini V12 Vision GT" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Lamborghini V12 Vision GT</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">1,000,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/bf/01/cf/bf01cf4f298c3284e3efcd33c2e251f5.jpg" alt="Tesla Model 3" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Tesla Model 3 2023</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">48,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+            <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/4e/f0/10/4ef010410d41cf7fafbd13323ff0a83b.jpg" alt="Toyota Hybrid 2025" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Toyota Hybrid 2025</h3>
+             <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/79/27/10/792710e224e78792e084bcd996b53b7b.jpg" alt="RENAULT LAGUNA 2026" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">RENAULT LAGUNA 2026</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">99,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> 
+
+  <!--sport cars section -->  
+   <section class="py-20 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">sport cars</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/ea/b1/bb/eab1bb9f37ebacff3c2461bc5355dc66.jpg" alt="BMW SORTING" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">BMW SPORTING</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">280,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/f3/8c/69/f38c697f9294e443905cbfdf94618bd5.jpg" alt="Blue Lamborghini Huracan" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Blue Lamborghini Huracan</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">340,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/62/b6/4e/62b64e21dfc0f5e0005b47645d474701.jpg" alt="Aston Martin DB11" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Aston Martin DB11</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">300,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/52/df/25/52df25343ac1e6878120d011b5cf309f.jpg" alt="AUDI XXR" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">AUDI XXR
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/08/92/61/0892616ae7be38aee5f6ddea02e8408a.jpg" alt="AUDI" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">AUDI
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/ba/1d/e9/ba1de978d480a37c90b98b9155346442.jpg" alt="AUDI SPOTAGE" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">AUDI SPOTAGE
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">500,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/webp80/1200x/c1/bd/eb/c1bdebc4936ebe7477740f5287e93077.webp" alt="BUGGATI DIVO" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">BUGGATI DIVO
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/webp80/736x/1f/d1/90/1fd190e7170cfa6bae37c75e2a94e9a4.webp" alt="BMW M5 SPORTAGE" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">BMW M5 SPORTAGE
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">600,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         
+
+      </div>
+    </div>
+  </section>
+
+<!-- OFF RADS CARS -->
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">OFF RADS CARS</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/c7/02/82/c7028255e2c193613640a5f8525b260e.jpg" alt="toyota hilux" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Toyota Hilux</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">109,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/21/d0/4e/21d04e5076bc4c41be04fcb7dcb7b76f.jpg" alt="RAM TRX" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">RAM TRX</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">208,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/38/d7/60/38d7602ec4da97f21f995ab40fd40075.jpg" alt="Ford Raptor" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Ford Raptor</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">260,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/07/34/75/0734757725fa342a6ae7c00040378a32.jpg" alt="Thar" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Thar</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">60,900,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/11/40/93/1140932bea2384dad517bcc0ffba6a42.jpg" alt="Land Rover Defender" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Land Rover Defender</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">19,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/4a/a6/10/4aa61028f9122a727ddf0f53c52fb66c.jpg" alt="Black Knight" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Black Knight</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">92,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+            <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/ae/ec/fc/aeecfc4bd0ef0f46f3e8eacee3354846.jpg" alt="Desert ford mustang" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Desert ford mustang</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">85,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/37/f1/83/37f1834cfe91012b3da9be6375adfa3a.jpg" alt="Gloss black modified Jeep " class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Gloss black modified Jeep </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">109,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+   
+   <!-- luxry cars -->  
+   <section class="py-20 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">luxury cars</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/69/95/6d/69956d1c00001156d04d4f023804ce01.jpg" alt="rolls royce phantom " class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">rolls royce phantom </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">600,500,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/84/d4/1f/84d41f436b1caf4c5837245d7118e289.jpg" alt="Rolls-Royce Spectre" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Rolls-Royce Spectre</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">500,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/c1/89/bf/c189bfbaf1299df1f577f682c042c879.jpg" alt="Bentley Flying Spur" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Bentley Flying Spur</h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">400,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/91/bb/b8/91bbb836994acfca7b5840b80fc3597d.jpg" alt="Mercedes-Maybach S-Class" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Mercedes-Maybach S-Class
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/736x/89/06/8e/89068ef8df880a496379d6af3f77fdfa.jpg" 
+           alt="BMW 7 i7" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">BMW 7 i7
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/38/37/22/383722808ed5f8a9070bd40568c10b84.jpg" alt="Porsche Panamera " class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Porsche Panamera
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">970,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+        <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/d4/ff/11/d4ff11e9716a62fa53637800f3cbe515.jpg" alt=" Cadillac Celestiq" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Cadillac Celestiq
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">480,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         <div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="
+         <"div class="bg-zinc-800 rounded-3xl overflow-hidden car-card">
+          <img src="https://i.pinimg.com/1200x/9b/69/d0/9b69d0c90629d7cbacaefe3394019112.jpg" alt="Mercedes-Benz S-Class" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl">Mercedes-Benz S-Class
+            </h3>
+            <p class="text-emerald-400 text-2xl font-semibold mt-2">199,000,000 RWF</p>
+            <a href="browse.html" class="btn-primary mt-6 block text-center text-white py-4 rounded-2xl font-semibold">GET IN THE WORD OF COLLECTION</a>
+          </div>
+        </div>
+         
+
+      </div>
+    </div>
+  </section>
+
+  <!-- footer-->
+ <footer class="bg-zinc-950 py-16 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-10">
+
+      <!-- Logo -->
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-sky-500 rounded-2xl flex items-center justify-center">
+            <i class="fa-solid fa-car text-white text-3xl"></i>
+          </div>
+          <h2 class="text-2xl font-bold">SAINT MOTORS</h2>
+        </div>
+        <p class="text-zinc-400">Where Legends Come to Life</p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">What We Do</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li>Car Sales</li>
+          <li>Quality Inspection</li>
+          <li>Flexible Financing</li>
+          <li>After Sales Service</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Company</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="about.html" class="hover:text-white">About Us</a></li>
+          <li>Our Story</li>
+          <li>Careers</li>
+          <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="browse.html" class="hover:text-white">Browse Cars</a></li>
+          <li>Services</li>
+          <li>Brands</li>
+          <li>FAQs</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h4 class="font-semibold mb-4">Connect With Us</h4>
+        <div class="flex gap-5 text-3xl mb-6">
+          <a href="https://wa.me/250788582330" target="_blank" class="hover:text-green-500"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/drey_o" target="_blank" class="hover:text-pink-500"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-sky-400"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p class="text-sm text-zinc-400">
+          Tel: <a href="tel:0788582330" class="hover:text-white">07885 82330</a><br>
+          Tel: <a href="tel:0782347955" class="hover:text-white">07823 47955</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center text-zinc-500 text-sm mt-16 pt-8 border-t border-zinc-800">
+      © 2026 SAINT MOTORS • Kigali & Musanze, Rwanda • All Rights Reserved
+    </div>
+  </footer>
+
+ <script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.dot');
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.style.opacity = i === index ? '1' : '0';
+    });
+    
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('bg-white', i === index);
+      dot.classList.toggle('bg-white/50', i !== index);
+    });
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }
+
+  function prevSlide() {
+    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+    showSlide(currentSlide);
+  }
+
+  function goToSlide(index) {
+    currentSlide = index;
+    showSlide(currentSlide);
+  }
+
+  // Auto slide every 5 seconds
+  setInterval(nextSlide, 2000);
+
+  // Initialize
+  showSlide(0);
+</script>
+</body>
+</html>

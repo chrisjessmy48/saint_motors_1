@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - SAINT MOTORS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .about-bg {
+      background-image: url('https://i.pinimg.com/1200x/77/b0/37/77b037082ff59262e8dcdfd483b86d2c.jpg'); 
+      background-size: cover;
+      background-position: center;
+      background-attachment: slide;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+ <!-- Navbar -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="logo.png" alt="Saint Motors" class="h-14 w-auto drop-shadow-lg">
+      <div>
+        <h1 class="text-2xl font-black tracking-tight">SAINT MOTORS</h1>
+        <p class="text-xs text-sky-400 -mt-1">Where Legends Come to Life</p>
+      </div>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="index.html" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" class="hover:text-sky-400">Services</a>
+      <a href="about.html" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" class="hover:text-sky-400">Contact</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-3xl" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-zinc-800 px-6 py-6">
+    <div class="flex flex-col gap-6 text-lg">
+      <a href="index.html" onclick="toggleMenu()" class="hover:text-sky-400">Home</a>
+      <a href="browse.html" onclick="toggleMenu()" class="hover:text-sky-400">Browse Cars</a>
+      <a href="services.html" onclick="toggleMenu()" class="hover:text-sky-400">Services</a>
+      <a href="about.html" onclick="toggleMenu()" class="hover:text-sky-400">About Us</a>
+      <a href="contact.html" onclick="toggleMenu()" class="hover:text-sky-400">Contact</a>
+    </div>
+  </div>
+</nav>
+  <!-- Hero -->
+  <section class="about-bg h-screen flex items-center">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h1 class="text-6xl md:text-7xl font-bold leading-tight mb-6">About SAINT MOTORS</h1>
+      <p class="text-2xl text-zinc-300">Where Legends Come to Life</p>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Story</h2>
+      <div class="prose prose-invert max-w-none text-lg leading-relaxed text-zinc-300">
+        <p>
+          SAINT MOTORS was founded in Rwanda with a simple but powerful vision: 
+          to provide high-quality vehicles that match the dreams and lifestyle of our people.
+        </p>
+        <p class="mt-6">
+          What started as a small dealership has grown into one of the most trusted car companies 
+          in Kigali and Musanze. We believe cars are more than machines — they represent success, 
+          family moments, adventures, and status.
+        </p>
+        <p class="mt-6">
+          Inspired by the spirit of NGD & DC FAMILY, we are committed to bringing only the best 
+          brands and models to our customers with honesty, quality, and excellent service.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section class="py-20 bg-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Values</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="text-center">
+          <i class="fa-solid fa-shield-halved text-6xl text-sky-400 mb-4"></i>
+          <h3 class="text-2xl font-semibold mb-3">Trust & Transparency</h3>
+          <p class="text-zinc-400">Honest pricing and full disclosure on every vehicle.</p>
+        </div>
+        <div class="text-center">
+          <i class="fa-solid fa-gem text-6xl text-sky-400 mb-4"></i>
+          <h3 class="text-2xl font-semibold mb-3">Quality First</h3>
+          <p class="text-zinc-400">Every car is thoroughly inspected before sale.</p>
+        </div>
+        <div class="text-center">
+          <i class="fa-solid fa-users text-6xl text-sky-400 mb-4"></i>
+          <h3 class="text-2xl font-semibold mb-3">Customer Obsessed</h3>
+          <p class="text-zinc-400">Your satisfaction is our top priority.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10">Our Mission</h2>
+      <p class="text-xl text-zinc-300 max-w-3xl mx-auto">
+        To deliver exceptional car buying experiences through premium vehicles, 
+        transparent service, and lasting customer relationships.
+      </p>
+    </div>
+  </section>
+<!-- Why Customers Trust Us -->
+<section class="py-20 bg-black">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-bold text-sky-400 mb-4">
+        Why Customers Trust SAINT MOTORS
+      </h2>
+      <p class="text-zinc-400 text-lg max-w-3xl mx-auto">
+        We focus on trust, quality, performance, and customer satisfaction.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+        <i class="fa-solid fa-car-side text-5xl text-sky-400 mb-6"></i>
+        <h3 class="text-2xl font-bold mb-4">Modern Vehicles</h3>
+        <p class="text-zinc-400">
+          Latest models with premium features and modern technology.
+        </p>
+      </div>
+
+      <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+        <i class="fa-solid fa-screwdriver-wrench text-5xl text-sky-400 mb-6"></i>
+        <h3 class="text-2xl font-bold mb-4">Professional Service</h3>
+        <p class="text-zinc-400">
+          Experienced team providing reliable support and maintenance.
+        </p>
+      </div>
+
+      <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+        <i class="fa-solid fa-money-check-dollar text-5xl text-sky-400 mb-6"></i>
+        <h3 class="text-2xl font-bold mb-4">Affordable Pricing</h3>
+        <p class="text-zinc-400">
+          Competitive prices and flexible payment options for customers.
+        </p>
+      </div>
+
+      <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+        <i class="fa-solid fa-earth-africa text-5xl text-sky-400 mb-6"></i>
+        <h3 class="text-2xl font-bold mb-4">Nationwide Reach</h3>
+        <p class="text-zinc-400">
+          Serving customers in Kigali, Musanze, and across Rwanda.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Company Statistics -->
+<section class="py-20 bg-zinc-900">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid md:grid-cols-4 gap-10 text-center">
+
+      <div>
+        <h2 class="text-6xl font-bold text-sky-400">500+</h2>
+        <p class="text-zinc-400 mt-3 text-lg">Vehicles Delivered</p>
+      </div>
+
+      <div>
+        <h2 class="text-6xl font-bold text-sky-400">5+</h2>
+        <p class="text-zinc-400 mt-3 text-lg">Years Experience</p>
+      </div>
+
+      <div>
+        <h2 class="text-6xl font-bold text-sky-400">24/7</h2>
+        <p class="text-zinc-400 mt-3 text-lg">Customer Support</p>
+      </div>
+
+      <div>
+        <h2 class="text-6xl font-bold text-sky-400">100%</h2>
+        <p class="text-zinc-400 mt-3 text-lg">Customer Satisfaction</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-20 bg-black">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-bold text-sky-400 mb-4">
+        Meet Our Team
+      </h2>
+      <p class="text-zinc-400 text-lg">
+        Dedicated professionals working to give you the best experience.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
+        <img src="https://i.pinimg.com/736x/50/4f/ea/504feaa849c03f907388603b54f84d15.jpg"
+             class="w-full h-72 object-cover">
+        <div class="p-8 text-center">
+          <h3 class="text-2xl font-bold">Chris Jessmy</h3>
+          <p class="text-sky-400 mt-2">Founder & CEO</p>
+        </div>
+      </div>
+
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1000"
+             class="w-full h-72 object-cover">
+        <div class="p-8 text-center">
+          <h3 class="text-2xl font-bold">Customer Support</h3>
+          <p class="text-sky-400 mt-2">Sales Manager</p>
+        </div>
+      </div>
+
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
+        <img src="https://i.pinimg.com/736x/cc/89/4f/cc894f277d2554c9e7e011bbf999a552.jpg"
+             class="w-full h-72 object-cover">
+        <div class="p-8 text-center">
+          <h3 class="text-2xl font-bold">Technical Team</h3>
+          <p class="text-sky-400 mt-2">Vehicle Inspection Expert</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 bg-zinc-900 text-center">
+  <div class="max-w-4xl mx-auto px-6">
+
+    <h2 class="text-5xl font-bold mb-6">
+      Start Your Journey With SAINT MOTORS
+    </h2>
+
+    <p class="text-zinc-400 text-xl mb-10">
+      Discover premium cars and trusted services built for you.
+    </p>
+
+    <div class="flex flex-col md:flex-row gap-6 justify-center">
+
+      <a href="browse.html"
+         class="bg-sky-500 hover:bg-sky-600 px-10 py-5 rounded-2xl text-lg font-semibold">
+         Browse Cars
+      </a>
+
+      <a href="contact.html"
+         class="border border-sky-500 hover:bg-sky-500 px-10 py-5 rounded-2xl text-lg font-semibold">
+         Contact Us
+      </a>
+
+    </div>
+  </div>
+</section>
+  
+    <!-- Footer -->
+  <footer class="bg-zinc-950 py-16 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-10">
+
+      <!-- Logo -->
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-sky-500 rounded-2xl flex items-center justify-center">
+            <i class="fa-solid fa-car text-white text-3xl"></i>
+          </div>
+          <h2 class="text-2xl font-bold">SAINT MOTORS</h2>
+        </div>
+        <p class="text-zinc-400">Where Legends Come to Life</p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">What We Do</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li>Car Sales</li>
+          <li>Quality Inspection</li>
+          <li>Flexible Financing</li>
+          <li>After Sales Service</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Company</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="about.html" class="hover:text-white">About Us</a></li>
+          <li>Our Story</li>
+          <li>Careers</li>
+          <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-zinc-400 text-sm">
+          <li><a href="browse.html" class="hover:text-white">Browse Cars</a></li>
+          <li>Services</li>
+          <li>Brands</li>
+          <li>FAQs</li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h4 class="font-semibold mb-4">Connect With Us</h4>
+        <div class="flex gap-5 text-3xl mb-6">
+          <a href="https://wa.me/250788582330" target="_blank" class="hover:text-green-500"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/drey_o" target="_blank" class="hover:text-pink-500"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-blue-500"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-sky-400"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p class="text-sm text-zinc-400">
+          Tel: <a href="tel:0788582330" class="hover:text-white">07885 82330</a><br>
+          Tel: <a href="tel:0782347955" class="hover:text-white">07823 47955</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center text-zinc-500 text-sm mt-16 pt-8 border-t border-zinc-800">
+      © 2026 SAINT MOTORS • Kigali & Musanze, Rwanda • All Rights Reserved
+    </div>
+  </footer>
+    <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
